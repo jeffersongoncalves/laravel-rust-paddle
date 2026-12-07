@@ -1,0 +1,19 @@
+[package]
+name = "laravel-rust-paddle"
+version = "0.1.0"
+edition = "2024"
+rust-version = "1.99"
+description = "Paddle Billing API client for Laravel for Rust: products, prices, customers, subscriptions, transactions, discounts, adjustments, events, notifications and webhook signature verification"
+license = "MIT"
+repository = "https://github.com/jeffersongoncalves/laravel-rust-paddle"
+keywords = ["laravel", "paddle", "billing", "subscriptions", "payments"]
+
+[dependencies]
+hex = "0.4.3"
+hmac = "0.13.0"
+laravel-rust = { version = "0.2.0", default-features = false }
+serde_json = "1"
+sha2 = "0.11.3"
+
+[dev-dependencies]
+tokio = { version = "1", features = ["macros", "rt-multi-thread"] }
