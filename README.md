@@ -2,6 +2,10 @@
 
 # Laravel Rust Paddle
 
+[![Release](https://img.shields.io/github/v/release/jeffersongoncalves/laravel-rust-paddle?style=flat-square)](https://github.com/jeffersongoncalves/laravel-rust-paddle/releases)
+[![Tests](https://img.shields.io/github/actions/workflow/status/jeffersongoncalves/laravel-rust-paddle/tests.yml?branch=main&label=tests&style=flat-square)](https://github.com/jeffersongoncalves/laravel-rust-paddle/actions/workflows/tests.yml)
+[![License](https://img.shields.io/github/license/jeffersongoncalves/laravel-rust-paddle?style=flat-square)](LICENSE.md)
+
 [Paddle Billing](https://www.paddle.com/) API client for [Laravel for Rust](https://laravel.com/rust): products, prices, customers, subscriptions, transactions, discounts, adjustments, events, notifications, and webhook signature verification.
 
 Rust port of [jeffersongoncalves/laravel-paddle](https://github.com/jeffersongoncalves/laravel-paddle). Every failure is an `Err`: missing required attributes are caught before sending, and Paddle errors carry `error.code`.
