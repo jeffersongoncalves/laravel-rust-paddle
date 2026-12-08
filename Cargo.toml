@@ -1,5 +1,5 @@
 [package]
-name = "laravel-rust-paddle"
+name = "jeffersongoncalves-laravel-rust-paddle"
 version = "0.1.0"
 edition = "2024"
 rust-version = "1.99"
@@ -7,6 +7,9 @@ description = "Paddle Billing API client for Laravel for Rust: products, prices,
 license = "MIT"
 repository = "https://github.com/jeffersongoncalves/laravel-rust-paddle"
 keywords = ["laravel", "paddle", "billing", "subscriptions", "payments"]
+
+[lib]
+name = "laravel_rust_paddle"
 
 [dependencies]
 hex = "0.4.3"
