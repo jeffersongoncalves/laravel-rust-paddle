@@ -16,7 +16,7 @@ Rust port of [jeffersongoncalves/laravel-paddle](https://github.com/jeffersongon
 
 ```toml
 [dependencies]
-laravel-rust-paddle = { git = "https://github.com/jeffersongoncalves/laravel-rust-paddle" }
+laravel-rust-paddle = "0.1"
 ```
 
 ```rust
